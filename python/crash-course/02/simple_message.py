@@ -1,2 +1,0 @@
-message = "Python"
-print(message)
