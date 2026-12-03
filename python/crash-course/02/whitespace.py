@@ -1,3 +1,4 @@
+# Whitespace
 languages = ["Python", "C", "Rust"]
 print(*languages, sep="\n")
 
