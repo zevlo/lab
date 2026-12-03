@@ -41,6 +41,3 @@ print(guests[-1] + " may not attend")
 guests.pop()
 
 print(guests[0] + " and " + guests[1] + " may attend")
-
-
-
